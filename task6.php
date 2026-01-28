@@ -1,0 +1,22 @@
+<?php
+$marks=85;
+switch(true){
+    case($marks>=90):
+        echo"Grade:S";
+        break;
+    case($marks>=75):
+        echo"Grade:A";
+        break;
+    case($marks>=60):
+        echo"Grade:B";
+        break;
+    case($marks>=50):
+        echo"Grade:C";
+        break;
+    case($marks>=40):
+        echo"Grade:Pass";
+        break;
+    default:
+        echo"Fail";
+}
+?>
