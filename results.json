@@ -1,0 +1,22 @@
+{
+  "students":[
+    {
+      "regno":"101",
+      "name":"Arun",
+      "marks":78,
+      "result":"PASS"
+    },
+    {
+      "regno":"102",
+      "name":"Riya",
+      "marks":45,
+      "result":"FAIL"
+    },
+    {
+      "regno":"103",
+      "name":"Kumar",
+      "marks":88,
+      "result":"PASS"
+    }
+  ]
+}
